@@ -5,6 +5,7 @@ import Home from './Home';
 import Players from './Players';
 import NewPlayer from './NewPlayer';
 import Navbar from './Navbar';
+import SinglePlayer from './SinglePlayer';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/jatekosok" element={<Players />} />
           <Route path="/ujjatekos" element={<NewPlayer />} />
+          <Route path="/jatekos/:id" element={<SinglePlayer />} />
         </Routes>
       </BrowserRouter>
     </>

@@ -23,6 +23,7 @@ function Players() {
                 {players.map(player => (
                     <div class="col-md-3">
                         <PlayerCard key={player.id}
+                            id={player.id}
                             name={player.name}
                             birth_date={player.birth_date}
                             world_ch_won={player.world_ch_won}

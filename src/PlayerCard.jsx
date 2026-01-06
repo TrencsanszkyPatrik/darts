@@ -1,7 +1,8 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import 'bootstrap-icons/font/bootstrap-icons.css'
 
-function PlayerCard({name, birth_date, world_ch_won, profile_url, image_url}) {
+function PlayerCard({id,name, birth_date, world_ch_won, profile_url, image_url}) {
     return (
         <div>
             <div class="card" style={{width: '18rem'}}>
@@ -11,7 +12,7 @@ function PlayerCard({name, birth_date, world_ch_won, profile_url, image_url}) {
                         <p class="card-text">Születési dátum: {birth_date}</p>
                         <p class="card-text">Világbajnoki cím(ek): {world_ch_won}</p>
                         <p class="card-text">Profil URL : {<Link to={profile_url}>Katt ide</Link>} </p>
-                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                        <Link to={`/jatekos/${id}`} class="btn btn-dark"> <i class="bi bi-arrow-right-circle-fill"></i>  </Link>
                     </div>
             </div>
         </div>
